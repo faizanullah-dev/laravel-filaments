@@ -1,0 +1,2 @@
+@livewire('leads.⚡index')
+
