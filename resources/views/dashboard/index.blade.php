@@ -7,6 +7,7 @@
         <div class="bg-white rounded-lg shadow p-6">
             <div class="flex items-center justify-between">
                 <div>
+                    
                     <p class="text-sm text-gray-600 mb-1">Total Products</p>
                     <h3 class="text-3xl font-bold text-gray-800">{{ \App\Models\Product::count() }}</h3>
                 </div>
